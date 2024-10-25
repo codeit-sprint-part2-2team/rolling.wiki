@@ -150,12 +150,11 @@ const Button = styled.button`
 
 ### 1. Mixin (믹스인)
 
-믹스인은 재사용이 가능한 스타일 블록으로, 여러 컴포넌트에서 공통적으로 사용할 수 있는 스타일을 정의합니다.이를 통해 코드의 중복을 줄이고, 일관된 스타일을 유지할 수 있습니다.
+여러 스타일을 하나의 그룹으로 묶어 복수 스타일을 일괄 적용할 때 사용하며, 공통 스타일이 반복될 경우 이를 모아 재사용하는 용도로 활용합니다.
 
 ```jsx
 import styled, { css } from 'styled-components';
 
-// 믹스인 정의
 const buttonStyles = css`
   background-color: #000;
 
@@ -164,7 +163,6 @@ const buttonStyles = css`
   }
 `;
 
-// 버튼 컴포넌트에서 믹스인 사용
 const Button = styled.button`
   ${buttonStyles}
   font-size: 16px;
@@ -175,12 +173,11 @@ const Button = styled.button`
 
 ### 2. Theme (테마)
 
-테마는 애플리케이션 전반에 걸쳐 적용되는 색상, 폰트, 간격등과 같은 스타일 속성을 정의하는 객체입니다. 테마를 사용하면 일관된 디자인을 유지하고, 필요에 따라 쉽게 스타일링을 할 수 있습니다.
+단일 스타일 속성 값들을 정의해, 특정 속성 하나씩 개별적으로 불러와 사용할 때 사용합니다.
 
 ```jsx
 import styled, { ThemeProvider } from 'styled-components';
 
-// 테마 정의
 const theme = {
   colors: {
     primary: 'blue',
@@ -190,12 +187,10 @@ const theme = {
   },
 };
 
-// 버튼 컴포넌트에서 테마 사용
 const Button = styled.button`
   background-color: ${(props) => props.theme.colors.primary};
 `;
 
-// 사용 예시
 const App = () => (
   <ThemeProvider theme={theme}>
     <Button>확인</Button>
