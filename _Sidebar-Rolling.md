@@ -3,5 +3,5 @@
 ### 컨벤션
 - 💻 Coding Conventions
 - 📝 Naming Conventions
-- 🚀 Commit Conventions
+- [🚀 Commit Conventions](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%9A%80-Commit-Conventions)
 - 🎨 Style Conventions
