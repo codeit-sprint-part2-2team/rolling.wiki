@@ -5,7 +5,7 @@
 - [📝 Naming Conventions](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%93%9D-Naming-Conventions)
 - [🚀 Commit Conventions](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%9A%80-Commit-Conventions)
 - [🎨 Style Conventions](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%8E%A8-Style-Conventions)
-- [🤙 효율적인 PR관리]()
+- [🤙 효율적인 PR관리](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%A4%99-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-PR-%EA%B4%80%EB%A6%AC)
 
 ## 가이드 문서
 - [📗 PropTypes 가이드](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%93%97-propTypes-%EA%B0%80%EC%9D%B4%EB%93%9C)
