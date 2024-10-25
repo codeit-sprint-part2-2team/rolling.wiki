@@ -26,9 +26,9 @@ npm install styled-components
 {
   ...
   "dependencies": {
-      ...
-      "styled-components": "^5.3.5"
-    },
+    ...
+    "styled-components": "^5.3.5"
+  },
 }
 ```
 
@@ -87,7 +87,7 @@ const List = styled.div`
       </div>
     </div>
   </div>
-</DeepNested>
+</List>
 ```
 
 ```jsx
@@ -148,7 +148,7 @@ const Button = styled.button`
 
 믹스인과 테마는 스타일 컴포넌트에서 공통되는 스타일의 재사용성과 일관성을 높이기 위한 두 가지 방법입니다.
 
-1. Mixin (믹스인)
+### 1. Mixin (믹스인)
 
 믹스인은 재사용이 가능한 스타일 블록으로, 여러 컴포넌트에서 공통적으로 사용할 수 있는 스타일을 정의합니다.이를 통해 코드의 중복을 줄이고, 일관된 스타일을 유지할 수 있습니다.
 
@@ -173,7 +173,7 @@ const Button = styled.button`
 <Button>확인</Button>
 ```
 
-1. Theme (테마)
+### 2. Theme (테마)
 
 테마는 애플리케이션 전반에 걸쳐 적용되는 색상, 폰트, 간격등과 같은 스타일 속성을 정의하는 객체입니다. 테마를 사용하면 일관된 디자인을 유지하고, 필요에 따라 쉽게 스타일링을 할 수 있습니다.
 
