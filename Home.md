@@ -1,7 +1,9 @@
 <br>
-- [WBS](https://www.notion.so/12c6344777c580e0bea7d6fad69aa16b?v=fd4d3c7d7b93407a92d8f005e493334c&pvs=4)
 
 # 📓 엔지니어링 위키
+
+[WBS]
+https://www.notion.so/12c6344777c580e0bea7d6fad69aa16b?v=fd4d3c7d7b93407a92d8f005e493334c&pvs=4
 
 ## 컨벤션
 - [💻 Coding Conventions](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%92%BB-Coding-Conventions)
