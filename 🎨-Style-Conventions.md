@@ -49,10 +49,51 @@ npm install styled-components
 
 ## 스타일 선언 순서
 
-1. 레이아웃 관련 스타일 : `display`, `margin`, `padding`
-2. 박스 모델 관련 스타일 : `width`, `height`, `border`, `box-shadow`
-3. 타이포그래피 관련 스타일 : `font-size`, `color`, `text-align`
-4. 기타 : 애니메이션 등
+### 속성별 순서
+
+1. 레이아웃 속성
+2. Box 모델 속성
+3. bg 속성
+4. 타이포 속성
+5. 외형 관련 속성
+6. 애니메이션 속성
+7. 기타속성
+
+### 코드예제
+
+```jsx
+.button {
+  /* Layout 속성 */
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+
+  /* Box 모델 관련 속성 */
+  width: 150px;
+  height: 50px;
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #ccc;
+
+  /* Background 관련 속성 */
+  background-color: #f0f0f0;
+
+  /* Typography 관련 속성 */
+  color: #333;
+  font-size: 16px;
+  text-align: center;
+
+  /* Visual 관련 속성 */
+  border-radius: 5px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+
+  /* Animation 및 Transition 관련 속성 */
+  transition: background-color 0.3s ease;
+
+  /* 기타 속성 */
+  cursor: pointer;
+}
+```
 
 
 ## CSS 결합자 사용
