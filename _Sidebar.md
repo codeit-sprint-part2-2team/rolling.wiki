@@ -1,6 +1,3 @@
-[WBS]
-https://www.notion.so/12c6344777c580e0bea7d6fad69aa16b?v=fd4d3c7d7b93407a92d8f005e493334c&pvs=4
-
 ## 컨벤션
 - [💻 Coding Conventions](https://www.notion.so/Coding-Conventions-1296344777c58173b0b5dc5f6854ab46)
 - [📝 Naming Conventions](https://www.notion.so/Naming-Conventions-1296344777c58130923cd4941e56d184)
