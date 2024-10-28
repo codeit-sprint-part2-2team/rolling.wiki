@@ -14,7 +14,7 @@ https://www.notion.so/12c6344777c580e0bea7d6fad69aa16b?v=fd4d3c7d7b93407a92d8f00
 - [🗄️ 버전 관리(마일스톤)](https://www.notion.so/12a6344777c58046b484cc2c4fbed830)
 
 ## 가이드 문서
-- [📗 PropTypes 가이드](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%93%97-propTypes-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [📗 PropTypes 가이드](https://www.notion.so/propTypes-12a6344777c580fb9eabe38c77fb6760)
 - [💄 Prettier 가이드](https://steady-modem-a01.notion.site/Prettier-Setting-1296344777c581d8884fd5d24c484ce7?pvs=4)
 - [🍞 이슈 브랜치 생성](https://codesyun.tistory.com/entry/Git-Issue-%EB%B0%8F-Issue-Branch-%EC%83%9D%EC%84%B1%ED%95%98%EC%97%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 - [💻 git cleanup 명령어 설정](https://www.notion.so/git-cleanup-12a6344777c580bdbc3afe3997b8af67)
