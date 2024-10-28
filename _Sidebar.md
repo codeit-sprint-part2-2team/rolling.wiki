@@ -14,4 +14,6 @@
 - [💬 코드 리뷰 하는 법](https://www.notion.so/12b6344777c580f0b0d6d7b3c9e7630c?pvs=4)
 
 ## 컴포넌트 개발
-- [🔍 공통 컴포넌트 & 기능 분석](https://github.com/codeit-sprint-part2-2team/rolling/wiki/%F0%9F%94%8D-%EA%B3%B5%ED%86%B5-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B6%84%EC%84%9D-&-%EA%B8%B0%EB%8A%A5)
+- [🔍 공통 컴포넌트 & 기능 분석](https://www.notion.so/1296344777c5817bb1cec7e45d5620f2)
+
+<br>
